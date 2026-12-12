@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-950 text-slate-100 antialiased selection:bg-paypal-light/30 selection:text-white font-sans;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(0, 112, 186, 0.08) 0%, transparent 60%),
+      radial-gradient(circle at 100% 100%, rgba(139, 92, 246, 0.04) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 19, 43, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(58, 75, 124, 0.5);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 112, 186, 0.8);
+}
+
+/* Card glassmorphism effect */
+.glass-panel {
+  background: rgba(17, 28, 58, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.glass-panel-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  border-color: rgba(0, 112, 186, 0.3);
+  box-shadow: 0 8px 30px -4px rgba(0, 48, 135, 0.25);
+  transform: translateY(-2px);
+}

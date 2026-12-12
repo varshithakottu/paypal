@@ -1,0 +1,24 @@
+{
+  "name": "flowguard-ai",
+  "version": "1.0.0",
+  "description": "FlowGuard AI — Merchant AI Copilot / Payment Reliability Engine for PayPal AI Hackathon 2026",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev"
+  },
+  "keywords": [
+    "paypal",
+    "hackathon",
+    "fintech",
+    "idempotency",
+    "reconciliation",
+    "gemini",
+    "merchant-copilot"
+  ],
+  "author": "FlowGuard AI Team",
+  "license": "MIT"
+}
